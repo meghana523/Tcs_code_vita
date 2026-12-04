@@ -14,3 +14,10 @@ access_specifier returnType methodName(parameter list) throws exceptionlist{
 }
 
 1) 
+
+Git Commands:
+-------------
+git init
+git add .
+git commit -m "Initial commit"
+git push
